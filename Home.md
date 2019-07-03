@@ -24,6 +24,9 @@ This repository also host a template file [manifest.json](https://github.com/Kos
 * [Item Modules](https://github.com/KospY/BasSDK/wiki/Item-modules)
 * [Level Modules](https://github.com/KospY/BasSDK/wiki/Level-modules)
 
+### Debuging
+* [Debug Console](https://github.com/KospY/BasSDK/wiki/Debug-console)
+
 ## Examples
 
 ### Shock Blade

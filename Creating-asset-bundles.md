@@ -1,0 +1,45 @@
+## Introduction
+
+An asset bundles is an Unity package file containing assets. This files can be loaded by the game and allow importing Unity objects like prefabs, meshes, textures, materials, particles, etc...
+
+Asset bundles are created with the SDK Unity project 'BasAssetsCreator'.
+
+## BasAssetsCreator
+
+The BasAssetsCreator is an Unity project that can be used to generate asset bundles.
+Before going next you ideally need to download the same version of Unity used by the game (currently 2019.1.8 for Update 6.1), and open the BasAssetsCreator folder in Unity.
+ 
+Once it's done, you should see something like this:
+![](https://i.imgur.com/B4hvdcB.png)
+
+I will not cover all the steps to create a new item, because that would be pretty long and difficult to maintain in the long term, so I will rather describe the content and how it work in general. 
+
+If you are looking about a complete tutorial about making a custom weapon, please check the different tutorial video I linked on the [home page](https://github.com/KospY/BasSDK/wiki).
+
+## Project folders
+
+![](https://i.imgur.com/nxJVlwR.png)
+
+### Assetbundles 
+This is the destination folder where the asset bundles will be created. The files generated here is what you need to copy into the final mod folder.
+
+### Assets 
+A free folder containing all the assets you need for your mod.
+
+### Audio 
+Contain a object called 'Audiocontainer'. Audiocontainer is a customized object referencing multiple audio files. It's used by the game for sound effects. JSON file are also referencing this object instead of sound files.
+
+### PhysicMaterials
+Contain all the physic material used by the game. Physic material is a Unity object used on colliders to define some surface properties. The game mainly use this materials to create different effects on collision (defined in the collision JSON files).
+
+###  Prefab 
+Contains the item prefabs. The SDK come with some example of already made items.
+To create a new item, it should be easier to just clone a prefab, rename it and do your modification on it (add you own meshes, define your damagers, etc)
+
+###  Scenes 
+When custom levels will be ready, it will contains the scenes that can be imported into the game. 
+
+### Scripts 
+This is the scripts used to configure items, add level objects and create asset bundles.
+This scripts are also present in the game so they are correctly referenced after importing.
+You normally don't need to touch them except if you want to improve the SDK itself (adding hints, new gizmos, new tools, etc...)

@@ -24,6 +24,16 @@ This repository also host a template file [manifest.json](https://github.com/Kos
 * [Item Modules](https://github.com/KospY/BasSDK/wiki/Item-modules)
 * [Level Modules](https://github.com/KospY/BasSDK/wiki/Level-modules)
 
+## Examples
+
+### Shock Blade
+* [Mod folder](https://github.com/KospY/BasSDK/tree/master/ModFolderExample/ShockBlade)
+* [Source code](https://github.com/KospY/BasSDK/tree/master/Plugins/ShockBlade)
+
+### Witch Broom
+* [Mod folder](https://github.com/KospY/BasSDK/tree/master/ModFolderExample/WitchBroom)
+* [Source code](https://github.com/KospY/BasSDK/tree/master/Plugins/WitchBroom)
+
 ## Tutorial videos
 * [Baron's guide on how to install mods post U6](https://www.youtube.com/watch?v=2JtNUPs0bqs&feature=youtu.be)
 * [Drag's guide on how to make modded weapons with the new SDK](https://www.youtube.com/watch?v=vaY6FMR2i_0&feature=youtu.be)

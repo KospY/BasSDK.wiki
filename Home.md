@@ -1,6 +1,8 @@
 Welcome to the BasSDK wiki!
 
-The Bas SDK is composed of 3 folders:
+With this SDK, you will find all the tools needed to create mods for the game Blade & Sorcery.
+
+This repository contain 3 folders:
 
 ## BasAssetsCreator
 An Unity project used to create assets bundles (compressed archive containing textures, meshes, sounds, etc...).

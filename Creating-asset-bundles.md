@@ -43,3 +43,22 @@ When custom levels will be ready, it will contains the scenes that can be import
 This is the scripts used to configure items, add level objects and create asset bundles.
 This scripts are also present in the game so they are correctly referenced after importing.
 You normally don't need to touch them except if you want to improve the SDK itself (adding hints, new gizmos, new tools, etc...)
+
+## Generating asset bundles
+Once your prefab is ready to be exported, click on it and set it to an asset bundle.
+
+![](https://i.imgur.com/XaXn3iP.png)
+
+You can choose any name you want, however it's highly recommended to have something unique to avoid conflict with other mods. You can also pack different prefab into the same asset bundle to optimize.
+
+Once asset bundle name are set, click on "Blade & Sorcery" and "Build asset bundle".
+
+![](https://i.imgur.com/aglOqN8.png)
+
+After some seconds you should see a line in the log saying that bundles has been exported and you will find them into the folder 'Assetbundles'.
+All dependencies of the prefab (meshes, materials, textures...) will be imported into the asset bundle.
+
+Optionally, you can also check the content of the asset bundle with the assetbundles tool (see below).
+
+![](https://i.imgur.com/bkVEThJ.png)
+

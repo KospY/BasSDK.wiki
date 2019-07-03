@@ -1,6 +1,6 @@
 ## Introduction
 
-Item modules are custom classes that can be loaded on each items. It's pretty useful do add different behaviors to an item without conflicting with others mods, as well as providing some parameters that can be directly edited from the JSON file. 
+Item modules are custom classes that can be loaded on each items. It's pretty useful to add different behaviors to an item without conflicting with others mods, as well as providing some parameters that can be directly edited from the JSON file. 
 
 Any module added to a JSON is added to the item, so you can add as many module as you want on any items (default or  even modded ones).
 

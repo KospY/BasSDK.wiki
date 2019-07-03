@@ -20,8 +20,9 @@ This repository also host a template file [manifest.json](https://github.com/Kos
 * [Referencing asset bundles](https://github.com/KospY/BasSDK/wiki/Referencing-asset-bundles)
 
 ### Plugins
-* [Configuring Visual Studio](https://github.com/KospY/BasSDK/wiki/Configuring-Visual-Studio-(Plugins))
-* [Item Modules](https://github.com/KospY/BasSDK/wiki/Item-modules-(Plugins))
+* [Configuring Visual Studio](https://github.com/KospY/BasSDK/wiki/Configuring-Visual-Studio)
+* [Item Modules](https://github.com/KospY/BasSDK/wiki/Item-modules)
+* [Level Modules](https://github.com/KospY/BasSDK/wiki/Level-modules)
 
 ## Tutorial videos
 * [Baron's guide on how to install mods post U6](https://www.youtube.com/watch?v=2JtNUPs0bqs&feature=youtu.be)

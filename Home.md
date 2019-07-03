@@ -15,7 +15,7 @@ This repository also host a template file [manifest.json](https://github.com/Kos
 ### JSON
 * [JSON](https://github.com/KospY/BasSDK/wiki/JSON)
 
-### Custom asset
+### Custom assets
 * [Creating asset bundles](https://github.com/KospY/BasSDK/wiki/Creating-asset-bundles)
 * [Referencing asset bundles](https://github.com/KospY/BasSDK/wiki/Referencing-asset-bundles)
 

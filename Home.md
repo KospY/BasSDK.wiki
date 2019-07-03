@@ -13,6 +13,7 @@ This repository also host a template file [manifest.json](https://github.com/Kos
 ## Documentation summary
 
 * [JSON](https://github.com/KospY/BasSDK/wiki/JSON)
+* [Creating asset bundles](https://github.com/KospY/BasSDK/wiki/Creating-asset-bundles)
 
 ## Tutorial videos
 * [Baron's guide on how to install mods post U6](https://www.youtube.com/watch?v=2JtNUPs0bqs&feature=youtu.be)

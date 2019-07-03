@@ -48,10 +48,12 @@ Each customized JSON should contain at least the fields `$type`, `id `and `versi
 You will find below an example of a clean mod to increase the health and locomotion speed of the player character.
 
 File "Creature_PlayerDefault.json"
-`{
+```
+{
   "$type": "BS.CreatureData, Assembly-CSharp",
   "id": "PlayerDefault",
   "version": 5,
   "health": 1000,
   "locomotionSpeed": 5.0
-}` 
+}
+```

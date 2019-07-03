@@ -23,4 +23,4 @@ What you need here is relative to the thing you want to do, but a good start wil
 ![](https://i.imgur.com/PnwtjE3.png)
 
 After that, you should be ready to code.
-To get started, please read the documentation about Item/Level modules and take a look at some examples like the ![Witch Broom](https://github.com/KospY/BasSDK/tree/master/Plugins/WitchBroom) or ![Shock blade](https://github.com/KospY/BasSDK/tree/master/Plugins/ShockBlade).
+To get started, please read the documentation about Item/Level modules and take a look at some examples like the [Witch Broom](https://github.com/KospY/BasSDK/tree/master/Plugins/WitchBroom) or [Shock blade](https://github.com/KospY/BasSDK/tree/master/Plugins/ShockBlade)

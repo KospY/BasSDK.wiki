@@ -13,3 +13,7 @@ This repository also host a template file [manifest.json](https://github.com/Kos
 ## Documentation summary
 
 [JSON](https://github.com/KospY/BasSDK/wiki/JSON)
+
+## Tutorial videos
+
+[Drag's guide on how to make modded weapons with the new SDK](https://www.youtube.com/watch?v=vaY6FMR2i_0&feature=youtu.be)

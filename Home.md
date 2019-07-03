@@ -1,5 +1,3 @@
-Welcome to the BasSDK wiki!
-
 With this SDK, you will find all the tools needed to create mods for the game Blade & Sorcery.
 
 This repository contain 3 folders:

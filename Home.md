@@ -1,14 +1,14 @@
 ## Introduction
 
-With this SDK, you will find all the tools needed to create mods for the game Blade & Sorcery.
+With this SDK, you will find all the tools you need to create mods for the game Blade & Sorcery.
 
-This repository contain 3 folders:
+This repository contains 3 folders:
 
-* **BasAssetsCreator** - An Unity project used to create assets bundles (compressed archive containing textures, meshes, sounds, etc...).
+* **BasAssetsCreator** - A Unity project used to create assets bundles (compressed archive containing textures, meshes, sounds, etc...).
 * **Plugins** - A visual studio project example of a plugin (generate a custom dll)
 * **ModFolderExample** - An example of finished mod.
 
-This repository also host a template file [manifest.json](https://github.com/KospY/BasSDK/blob/master/manifest.json) to be used as a template for mod creation.
+This repository also hosts a template file [manifest.json](https://github.com/KospY/BasSDK/blob/master/manifest.json) to be used as a template for mod creation.
 
 ## Documentation summary
 

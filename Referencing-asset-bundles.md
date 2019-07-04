@@ -12,7 +12,7 @@ For this mod, we need two JSON:
 
 In this JSON, the line referencing the item prefab is `prefabName`.
 
-In a default JSON, this parameter only refer to the name of the asset to load, and there is no path because everything in contained in the same resource folder. But for a mod, we need to reference the assetBundle name so the game know where to look at.
+In a default JSON, this parameter only refers to the name of the asset to load, and there is no path because everything is contained in the same resource folder. But for a mod, we need to reference the assetBundle name so the game knows where to look at.
 
 The correct syntax for that is the following: `"prefabName": "@AssetBundleName:PrefabName",`
 
@@ -74,4 +74,4 @@ FX_WitchBroom.json:
 ...
 }
 ```
-It's important to note that all field referencing an asset (often named `xxxPath`) in all JSON will use the same syntax. So for a FX JSON, we could also reference a particle prefab (`particlePrefabPath`) or a projector for a custom decal (`projectorPrefabPath`).
+It is important to note that all fields referencing an asset (often named `xxxPath`) in all JSON will use the same syntax. So for a FX JSON, we could also reference a particle prefab (`particlePrefabPath`) or a projector for a custom decal (`projectorPrefabPath`).

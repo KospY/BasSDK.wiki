@@ -1,12 +1,12 @@
 ## Introduction
 
-Item modules are custom classes that can be loaded on each items. It's pretty useful to add different behaviors to an item without conflicting with others mods, as well as providing some parameters that can be directly edited from the JSON file. 
+Item modules are custom classes that can be loaded on each item. It's pretty useful to add different behaviors to an item without conflicting with others mods, as well as providing some parameters that can be directly edited from the JSON file. 
 
-Any module added to a JSON is added to the item, so you can add as many module as you want on any items (default or  even modded ones).
+Any module added to a JSON is added to the item, so you can add as many modules as you want on any item (default or  even modded ones).
 
 ## C# code
 
-Item module are done in C# using visual studio, to create a new module, you need to create a new class that derive from `ItemModule`
+Item modules are done in C# using visual studio, to create a new module, you need to create a new class that derives from `ItemModule`
 
 ```
 public class ItemModuleTest : ItemModule
@@ -24,7 +24,7 @@ public class ItemModuleTest : ItemModule
 }
 ```
 
-Item modules are not a component (monobehaviour), therefore it can be used as a container for data only (so others scripts could query it to get custom information). However, if you need extra functionalities, it is best to add a custom component yourself from the load method. 
+Item module is not a component (monobehaviour), therefore it can be used as a container for data only (so others scripts could query it to get custom information). However, if you need extra functionalities, it is best to add a custom component yourself from the load method. 
 
 You will find below an example from the Shock Blade.
 
@@ -97,7 +97,7 @@ For more information about the different available methods of MonoBehaviour, see
 
 ## JSON reference
 
-Once you done with your C# code, just compile and copy the resulting DLL to the mod folder in SteamingAssets.
+Once you're done with your C# code, just compile and copy the resulting DLL to the mod folder in SteamingAssets.
 
 All the DLL get loaded by the game on start, so the next step is to reference the module class in a JSON.
 

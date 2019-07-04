@@ -1,13 +1,13 @@
 ## Introduction
 
-Level modules are custom classes that can be loaded on each level. It allow different behaviors to run on each level without conflicting with others mods, as well as providing some level parameters that can be directly edited from the JSON file. You can add as many module as you want on any existing or custom level.
+Level modules are custom classes that can be loaded on each level. It allows different behaviors to run on each level without conflicting with others mods, as well as providing some level parameters that can be directly edited from the JSON file. You can add as many modules as you want on any existing or custom level.
 
 Any module added to a level JSON is called when the level load and unload, with the exception of the "Master" level.
 The master level is a specific scene that is always loaded and never get unloaded. So if you need a general / game script to run the best way is to add the module to the master level.
 
 ## C# code
 
-Level module are done in C# using visual studio, to create a new module, you need to create a new class that derive from `LevelModule`
+Level module are done in C# using visual studio, to create a new module, you need to create a new class that derives from `LevelModule`
 
 ```
 public class LevelModuleTest : LevelModule
@@ -36,11 +36,11 @@ public class LevelModuleTest : LevelModule
 }
 ```
 
-Level modules are not a component (monobehaviour), and it can be used only as a container for data if needed (so others scripts could query it to get custom information).
+Level modules are not a component (monobehaviour), and it can be used only as a container for data if needed (so others scripts could query it to get customized information).
 
 ## JSON reference
 
-Once you done with your C# code, just compile and copy the resulting DLL to the mod folder in SteamingAssets.
+Once you're done with your C# code, just compile and copy the resulting DLL to the mod folder in SteamingAssets.
 
 All the DLL get loaded by the game on start, so the next step is to reference the module class in a JSON.
 
@@ -48,7 +48,7 @@ To add the module to a level, just look at the `modules` array in the level JSON
 
 `"$type": "YourNamespace.YourItemModuleName, YourAssemblyName"`
 
-The game already use modules internally, here is an example of the Home level JSON:
+The game already uses modules internally, here is an example of the Home level JSON:
 
 ```
 {

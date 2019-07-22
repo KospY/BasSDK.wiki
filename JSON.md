@@ -17,7 +17,7 @@ Currently, the game use 21 types of JSON:
 * **Damager** - Damage definition for an item (damage type, penetration force, impulse force needed...)
 * **Effects** - Effect to apply on a creature or object (electricity effect for example)
 * **Expressions** - Character face expression
-* **FingerPoses** - Local IK position of fingers (pointing on menu book, grabbing...)
+* **HandPoses** - Positions and rotations of fingers (pointing on menu book, grabbing...)
 * **FXs** - Effects used for collisions, magic or other things (particles, sounds, decals...)
 * **HandPoses** - Array of positions and rotations to define a hand pose (grabbed, pointing, etc...)
 * **Interactables** - Parameters for interactable objects (handles, holsters, ropes...) 

@@ -19,7 +19,7 @@ To use it you need to place it in the desired position and press "Create level p
 ![](https://i.imgur.com/3bj57kM.png)
 
 A material and cubemap will be created near the scene and the files will be set with an asset bundle label.
-This label can be merged later if your mods also use an asset bundle for other items (Unity don't allow maps and assets to be merged in the same asset bundle).
+This label can be merged later if your mod also use an asset bundle for other items (Unity don't allow maps and assets to be merged in the same asset bundle).
 ![](https://i.imgur.com/81R2y9q.png)
 
 # Wave selector

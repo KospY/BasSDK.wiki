@@ -59,7 +59,6 @@ UI World Map is used to display available levels.
 ![](https://i.imgur.com/g10QiIP.jpg)
 
 Notes: 
-* Item will spawn relative to their holder point.
 * DefaultMap prefab is the same as the one in the home (so you can use the prefab to check the position index).
 * It's possible to create new maps and put them in a dedicated level that can be accessed from the default map in the home, or directly from a custom home (total conversion mods).
 * Home map can be changed in Game.json (`levelHome `parameter)

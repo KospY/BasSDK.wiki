@@ -64,7 +64,7 @@ Notes:
 * Home map can be changed in Game.json (`levelHome` parameter)
 
 # Mirror
-The `Mirror` prefab is used to display a mirror on the referenced mesh.
+The Mirror component and prefab is used to display a mirror on the referenced mesh.
 Parameters should be self explanatory.
 
 ![](https://i.imgur.com/SIF7xJO.png)
@@ -73,11 +73,17 @@ Parameters should be self explanatory.
 The `PageViewer` prefab show text and image of the page group ID provided.
 New pages can be setup by appending text JSON (see `pageGroups` property)
 
-![](https://i.imgur.com/TeW7ouC.png)
+![](https://i.imgur.com/TeW7ouC.png
 
 # Weapon rack
+The `WeaponRack` prefab is the same rack used in-game. It contain already configured holder definitions.
+Checking 'Player Rack' will spawn the player owned weapon on it.
+
+![](https://i.imgur.com/PzaY4UF.png)
 
 # Ropes, Ladders
+
+
 
 # Props / Spawners
 

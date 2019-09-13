@@ -77,13 +77,16 @@ New pages can be setup by appending text JSON (see `pageGroups` property)
 
 # Weapon rack
 The `WeaponRack` prefab is the same rack used in-game. It contain already configured holder definitions.
-Checking 'Player Rack' will spawn the player owned weapon on it.
+Checking 'Player Rack' will spawn the saved player weapons on it.
 
 ![](https://i.imgur.com/PzaY4UF.png)
 
-# Ropes, Ladders
+# Ropes
+Rope Definition component are used to create ropes. It derive from Handle Definition and automatically generate a rope in game from the start and end position provided. Parameters should be self explanatory.
 
+![](https://i.imgur.com/fHKdGcB.png)
 
+# Ladders
 
 # Props / Spawners
 

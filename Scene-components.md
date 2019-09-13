@@ -25,7 +25,7 @@ This label can be merged later if your mod also use an asset bundle for other it
 
 ![](https://i.imgur.com/81R2y9q.png)
 
-# Wave selector and spawn location
+# Wave selector
 UI Wave Selector is used to display the wave selector menu.
 The array `waveSelectors` in the wave JSON is used to reference the ID set on this component. 
 
@@ -46,10 +46,23 @@ Spawn point is the reference of the transform used to spawn the item.
 ![](https://i.imgur.com/yIGbox2.png)
 
 Notes: 
-* Item will spawn relative to their holder point
+* Item will spawn relative to their holder point.
 * ItemSelector prefab can be used to set an item selector (include a book mesh).
 
 # World map
+UI World Map is used to display available levels.
+The parameter `mapId` in the level JSON is used to reference the ID set on this component. 
+Locations are the parent transform of a list of transforms representing the available locations on the map. 
+The parameter `mapLocation` in the level JSON reference the `locations` child index directly (so transforms order).
+Canvas Detail reference the transform used to show level detail.
+
+![](https://i.imgur.com/g10QiIP.jpg)
+
+Notes: 
+* Item will spawn relative to their holder point.
+* DefaultMap prefab is the same as the one in the home (so you can use the prefab to check the position index).
+* It's possible to create new maps and put them in a dedicated level that can be accessed from the default map in the home, or directly from a custom home (total conversion mods).
+* Home map can be changed in Game.json (`levelHome `parameter)
 
 # Mirror
 

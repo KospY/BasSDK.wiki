@@ -23,13 +23,14 @@ Currently, the game use 21 types of JSON:
 * **Items** - Parameters for all existing items (weapons, apparels, potions...)
 * **Levels** - Parameters for all existing levels (Arena, Ruins, etc...)
 * **LootTables** - Same as CreatureTable but for items. Used to randomly fill containers with equipment.
+* **Menus** - Book menu page parameters
 * **PhysicMaterials** - Physical surface parameters (toughness, velocity absorption...)
 * **Ragdolls** - Colliders, joints and rigid bodies parameters for creatures
 * **Spells** - Still WIP. Will contain all the parameters for spells
 * **Texts** - Still WIP. Will contain all the text translation for each language
 * **UMAPresets** - Human look parameters (hair color, size, beard....)
 * **Waves** - Wave definition (creature spawned, order, min/max count...) 
-* **Global.json** - Global parameters of the game
+* **Game.json** - Game parameters
 
 Keep in mind that each data type can be referenced by others (like container -> lootTable -> items), so try to avoid changing ID as it could break some references.
 

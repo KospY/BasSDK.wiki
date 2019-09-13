@@ -64,6 +64,10 @@ Notes:
 * Home map can be changed in Game.json (`levelHome` parameter)
 
 # Mirror
+Mirror prefab is used to display a mirror on the referenced mesh.
+Parameters should be self explanatory.
+
+![](https://i.imgur.com/SIF7xJO.png)
 
 # Signs
 

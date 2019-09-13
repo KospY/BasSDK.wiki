@@ -70,7 +70,7 @@ Parameters should be self explanatory.
 ![](https://i.imgur.com/SIF7xJO.png)
 
 # Pages viewer
-The `PageViewer` show text and image of the page group ID provided.
+The `PageViewer` prefab show text and image of the page group ID provided.
 New pages can be setup by appending text JSON (see `pageGroups` property)
 
 ![](https://i.imgur.com/TeW7ouC.png)

@@ -7,7 +7,7 @@ Asset bundles are created with the SDK Unity project 'BasAssetsCreator'.
 ## BasAssetsCreator
 
 The BasAssetsCreator is an Unity project that can be used to generate asset bundles.
-Before going further you ideally need to download the same version of Unity used by the game (currently 2019.1.8 for Update 6.1), and open the BasAssetsCreator folder in Unity.
+Before going further you ideally need to download the same version of Unity used by the game (currently 2019.1.14 for Update 7), and open the BasAssetsCreator folder in Unity.
  
 Once it's done, you should see something like this:
 ![](https://i.imgur.com/B4hvdcB.png)
@@ -37,7 +37,7 @@ Contains the item prefabs. The SDK comes with some examples of already made item
 To create a new item, it should be easier to just clone a prefab, rename it and do your modification on it (add you own meshes, define your damagers, etc)
 
 ###  Scenes 
-When custom levels will be ready, it will contain the scenes that can be imported into the game. 
+Contain the scenes/levels that can be imported into the game. 
 
 ### Scripts 
 These are the scripts used to configure items, add level objects and create asset bundles.

@@ -95,13 +95,18 @@ The `Ladder Builder` component allow you to quickly generate ladders from rung p
 
 ![](https://i.imgur.com/j8SXf6B.png)
 
-# Props / Spawners
+# Item Spawner
 The `Item Spawner` component allow you to spawn an item not available from the SDK (barrels, crates, weapons, etc...)
 
 ![](https://i.imgur.com/8BEq0PM.png)
 
 Notes: 
 * If your mod contains some item prefabs, you can directly drop them in the scene.
+
+# Creature Spawner
+The `Creature Spawner` component allow you to spawn a creature with some parameters.
+
+![](https://i.imgur.com/zOuMCeD.png)
 
 # Audio linker
 

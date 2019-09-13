@@ -1,6 +1,6 @@
-# Overview
+# Scene example
 
-The SDK include an example of a scene ready to be exported to asset bundle. It's recommended to take a look at this scene before going next. You will find below the level components that can be used by the game.
+The SDK include an example of a scene ready to be exported to asset bundle (ProtoLevel). It's recommended to take a look at this scene before going next. You will find below the level components that can be used by the game.
 
 ![](https://i.imgur.com/FXnnVW9.png)
 

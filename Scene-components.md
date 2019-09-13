@@ -26,7 +26,7 @@ This label can be merged later if your mod also use an asset bundle for other it
 ![](https://i.imgur.com/81R2y9q.png)
 
 # Wave selector and spawn location
-UI wave Selector is used to display the wave selector menu.
+UI Wave Selector is used to display the wave selector menu.
 The array `waveSelectors` in the wave JSON is used to reference the ID set on this component. 
 
 ![](https://i.imgur.com/b3s3r78.png)
@@ -37,11 +37,17 @@ Spawn Location reference the spawn location component, used to reference the gro
 
 Notes: 
 * It's possible to create multiple wave selector with different spawn points and waves.
-* AltarSandBook or AltarGreyBook prefabs can be used to set a wave selector.
-
-# Spawn locations
+* AltarSandBook or AltarGreyBook prefabs can be used to set a wave selector (include an altar and book mesh).
 
 # Item selector
+UI Item Selector is used to display the item selector menu.
+Spawn point is the reference of the transform used to spawn the item.
+
+![](https://i.imgur.com/yIGbox2.png)
+
+Notes: 
+* Item will spawn relative to their holder point
+* ItemSelector prefab can be used to set an item selector (include a book mesh).
 
 # World map
 

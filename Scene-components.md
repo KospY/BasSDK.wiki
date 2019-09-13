@@ -51,12 +51,10 @@ Notes:
 
 # World map
 UI World Map is used to display available levels.
-The parameter `mapId` in the level JSON is used to reference the ID set on this component. 
-
-Locations are the parent transform of a list of transforms representing the available locations on the map. 
-
-The parameter `mapLocation` in the level JSON reference the `locations` child index directly (so transforms order).
-Canvas Detail reference the transform used to show level detail.
+* The parameter `mapId` in the level JSON is used to reference the ID set on this component. 
+* Locations are the parent transform of a list of transforms representing the available locations on the map. 
+* The parameter `mapLocation` in the level JSON reference the `locations` child index directly (so transforms order).
+* Canvas Detail reference the transform used to show level detail.
 
 ![](https://i.imgur.com/g10QiIP.jpg)
 

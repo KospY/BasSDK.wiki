@@ -64,12 +64,16 @@ Notes:
 * Home map can be changed in Game.json (`levelHome` parameter)
 
 # Mirror
-Mirror prefab is used to display a mirror on the referenced mesh.
+The `Mirror` prefab is used to display a mirror on the referenced mesh.
 Parameters should be self explanatory.
 
 ![](https://i.imgur.com/SIF7xJO.png)
 
-# Signs
+# Pages viewer
+The `PageViewer` show text and image of the page group ID provided.
+New pages can be setup by appending text JSON (see `pageGroups` property)
+
+![]https://i.imgur.com/TeW7ouC.png)
 
 # Weapon rack
 

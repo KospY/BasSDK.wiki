@@ -73,7 +73,7 @@ Parameters should be self explanatory.
 The `PageViewer` prefab show text and image of the page group ID provided.
 New pages can be setup by appending text JSON (see `pageGroups` property)
 
-![](https://i.imgur.com/TeW7ouC.png
+![](https://i.imgur.com/TeW7ouC.png)
 
 # Weapon rack
 The `WeaponRack` prefab is the same rack used in-game. It contain already configured holder definitions.

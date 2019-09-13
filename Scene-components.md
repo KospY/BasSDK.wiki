@@ -7,11 +7,20 @@ The SDK include an example of a scene ready to be exported to asset bundle (Prot
 You will find below the level components that can be used by the game:
 
 # Level Definition
-Level definition is the only mandatory component in the scene. It define the starting position of the player, if the player body must be spawned and allow referencing some transforms that can be used later from a level modules.
+Level definition is the only mandatory component in the scene. It define the starting position of the player, if the player body must be spawned and allow referencing some transforms that can be used later from level modules.
 
 ![](https://i.imgur.com/oAKIZcp.png)
 
 # Render cube map
+This component allow the creation of the preview orb on the world map.
+
+![](https://i.imgur.com/3bj57kM.png)
+
+To use it you need to place it in the desired position and press "Create level preview"
+![](https://i.imgur.com/0wNiSbq.png)
+A material and cubemap will be created near the scene and the files will be set with an asset bundle label.
+This label can be merged later if your mods also use an asset bundle for other items (Unity don't allow maps and assets to be merged in the same asset bundle).
+![](https://i.imgur.com/81R2y9q.png)
 
 # Wave selector
 
@@ -32,3 +41,5 @@ Level definition is the only mandatory component in the scene. It define the sta
 # Props / Spawners
 
 # Audio linker
+
+# Creating asset bundle

@@ -13,11 +13,9 @@ Level definition is the only mandatory component in the scene. It define the sta
 
 # Render cube map
 This component allow the creation of the preview orb on the world map.
-
-![](https://i.imgur.com/3bj57kM.png)
-
-To use it you need to place it in the desired position and press "Create level preview"
 ![](https://i.imgur.com/0wNiSbq.png)
+To use it you need to place it in the desired position and press "Create level preview"
+![](https://i.imgur.com/3bj57kM.png)
 A material and cubemap will be created near the scene and the files will be set with an asset bundle label.
 This label can be merged later if your mods also use an asset bundle for other items (Unity don't allow maps and assets to be merged in the same asset bundle).
 ![](https://i.imgur.com/81R2y9q.png)

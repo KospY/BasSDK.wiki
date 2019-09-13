@@ -86,10 +86,25 @@ Rope Definition component are used to create ropes. It derive from Handle Defini
 
 ![](https://i.imgur.com/fHKdGcB.png)
 
-# Ladders
+Notes: 
+* The prefabs `RopeHorizontal` and `RopeVertical` can be used to create rope quicker.
+* Vertical and horizontal prefabs use different handle value (see JSON), so try to use the one suited for your needs.
+
+# Ladder builder
+The `Ladder Builder` component allow you to quickly generate ladders from rung prefabs.
+
+![](https://i.imgur.com/j8SXf6B.png)
 
 # Props / Spawners
+The `Item Spawner` component allow you to spawn an item not available from the SDK (barrels, crates, weapons, etc...)
+
+![](https://i.imgur.com/8BEq0PM.png)
+
+Notes: 
+* If your mod contains some item prefabs, you can directly drop them in the scene.
 
 # Audio linker
 
-# Creating asset bundle
+Attach this component to any audiosource to automatically link it to the game mixer in game (to make sound options working as well as slowing time effect).
+
+![](https://i.imgur.com/iXUPfyD.png)

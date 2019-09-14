@@ -6,29 +6,28 @@ To prevent this, an identifier field as been set in some arrays, and the seriali
 Below you will find the list of the current arrays that can be updated relative to their identifier field.
 
 ## Level JSON
-
-modes (ID field: name)
-modules (ID field: $type)
+* modes (ID field: name)
+* modules (ID field: $type)
 
 ## Text JSON
-pagegroups (ID field: id), 
-strings (ID field: id)
+* pagegroups (ID field: id), 
+* strings (ID field: id)
 
 ## Ragdoll JSON
-parts (ID field: bone)
+* parts (ID field: bone)
 
 ## Item JSON
-displayNames (ID field: language)
-descriptions (ID field: language)
-modules (ID field: $type)
-damagers (ID field: transformName)
-interactables (ID field: transformName)
-whooshs (ID field: transformName)
-customSnaps (ID field: holderName)
+* displayNames (ID field: language)
+* descriptions (ID field: language)
+* modules (ID field: $type)
+* damagers (ID field: transformName)
+* interactables (ID field: transformName)
+* whooshs (ID field: transformName)
+* customSnaps (ID field: holderName)
 
 ## Creature JSON
-spells (ID field: spellID)
-holders (ID field: name)
+* spells (ID field: spellID)
+* holders (ID field: name)
 
 Notes:
 * If you don't put the ID field in the JSON, an error will be thrown in the console and the JSON will be ignored.

@@ -1,5 +1,5 @@
 By default, when you create a JSON file used to override the default one, each array will be appended with the data from the custom JSON. 
-It's ok for some array, however it prevent overriding an existing array item as the JSON serializer will rather create another item instead, causing duplicates.
+It's ok for simple arrays, however for more complex ones it prevent overriding an existing item as the JSON serializer will rather create another item instead, causing duplicates.
 
 To prevent this, an identifier field as been set in some arrays, and the serializer will instead update the corresponding array item if an item in the custom JSON have the same ID.
 

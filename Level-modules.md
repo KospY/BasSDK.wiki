@@ -44,7 +44,7 @@ Once you're done with your C# code, just compile and copy the resulting DLL to t
 
 All the DLL get loaded by the game on start, so the next step is to reference the module class in a JSON.
 
-To add the module to a level, just look at the `modules` array in the level JSON and add a new module with this syntax: 
+To add the module to a level, just look at the `modules` array in the 'modes' array in the level JSON and add a new module with this syntax: 
 
 `"$type": "YourNamespace.YourItemModuleName, YourAssemblyName"`
 
@@ -52,30 +52,27 @@ The game already uses modules internally, here is an example of the Home level J
 
 ```
 {
-  "$type": "BS.LevelData, Assembly-CSharp",
-  "id": "Home",
-  "version": 1,
-  "displayNames": [],
-  "descriptions": [],
-  "spawnPlayer": true,
-  "spawnBody": true,
-  "fadeOutTime": 3.0,
-  "modules": [
-    {
-      "$type": "BS.LevelModuleDeath, Assembly-CSharp",
-      "behaviour": 1,
-      "deathWaitTime": 10.0,
-      "deathSlowMo": 0.05,
-      "deathSlowMoDuration": 0.25
-    },
-    {
-      "$type": "BS.LevelModuleCleaner, Assembly-CSharp",
-      "cleanerRate": 5.0
-    },
-    {
-      "$type": "BS.LevelModuleSave, Assembly-CSharp"
-    }
-  ]
+   "$type":"BS.LevelData, Assembly-CSharp",
+   "id":"Home",
+   "version":2,
+   "modes":[
+      {
+         "name":"Default",
+         "modules":[
+            {
+               "$type":"BS.LevelModuleDeath, Assembly-CSharp",
+               "behaviour":1,
+               "deathWaitTime":10.0,
+               "deathSlowMo":0.05,
+               "deathSlowMoDuration":0.25
+            },
+            {
+               "$type":"BS.LevelModuleCleaner, Assembly-CSharp",
+               "cleanerRate":5.0
+            }
+         ]
+      }
+   ]
 }
 ```
 Modules are fully deserialized so don't hesitate to declare some public variables to enhance the modularity of your plugins. 
@@ -86,14 +83,19 @@ For example, if you want to add the save functionality to the arena (saving play
 
 ```
 {
-  "$type": "BS.LevelData, Assembly-CSharp",
-  "id": "Arena",
-  "version": 1,
-  "modules": [
-    {
-      "$type": "BS.LevelModuleSave, Assembly-CSharp"
-    }
-  ]
+   "$type":"BS.LevelData, Assembly-CSharp",
+   "id":"Arena",
+   "version":2,
+   "modes":[
+      {
+         "name":"Default",
+         "modules":[
+            {
+               "$type":"BS.LevelModuleSave, Assembly-CSharp"
+            }
+         ]
+      }
+   ]
 }
 ```
 

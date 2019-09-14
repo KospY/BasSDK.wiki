@@ -52,7 +52,6 @@ So, for example, if you want to add a tips in the house as well as changing the 
       "text": "Hello mates!"
     }
   ]
-}```
+}
+```
 
-Important note:
-If you don't put the corresponding ID field in the custom JSON, an error will be thrown in the console and the JSON will be ignored.

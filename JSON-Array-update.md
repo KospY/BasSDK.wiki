@@ -32,7 +32,7 @@ Below you will find the list of the current arrays concerned with the name of th
 
 ## JSON example
 
-For example, if you want to add a tips in the house as well as changing the default help text in the book, you can do the following:
+For example, if you want to add a tip in the house as well as changing the default help text in the book, you can do the following:
 
 ```
 {

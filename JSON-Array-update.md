@@ -3,7 +3,7 @@ It's ok for some array, however it prevent overriding an existing array item as 
 
 To prevent this, an identifier field as been set in some arrays, and the serializer will instead update the corresponding array item if an item in the custom JSON have the same ID.
 
-Below you will find the list of the current arrays that can be updated relative to their identifier field.
+Below you will find the list of the current arrays concerned with the name of their identifier field:
 
 ## Level JSON
 * modes (ID field: name)
@@ -29,5 +29,5 @@ Below you will find the list of the current arrays that can be updated relative 
 * spells (ID field: spellID)
 * holders (ID field: name)
 
-Notes:
-* If you don't put the ID field in the JSON, an error will be thrown in the console and the JSON will be ignored.
+Important note:
+If you don't put the corresponding ID field in the custom JSON, an error will be thrown in the console and the JSON will be ignored.

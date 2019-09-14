@@ -20,7 +20,7 @@ This repository also hosts a template file [manifest.json](https://github.com/Ko
 ### Custom assets
 * [Creating asset bundles](https://github.com/KospY/BasSDK/wiki/Creating-asset-bundles)
 * [Referencing asset bundles](https://github.com/KospY/BasSDK/wiki/Referencing-asset-bundles)
-* [Level components](https://github.com/KospY/BasSDK/wiki/Scene-components)
+* [Scene components](https://github.com/KospY/BasSDK/wiki/Scene-components)
 
 ### Plugins
 * [Configuring Visual Studio](https://github.com/KospY/BasSDK/wiki/Configuring-Visual-Studio)

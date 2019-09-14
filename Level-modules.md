@@ -44,7 +44,7 @@ Once you're done with your C# code, just compile and copy the resulting DLL to t
 
 All the DLL get loaded by the game on start, so the next step is to reference the module class in a JSON.
 
-To add the module to a level, just look at the `modules` array in the 'modes' array in the level JSON and add a new module with this syntax: 
+To add the module to a level, just look at the `modules` array in the `modes` array in the level JSON and add a new module with this syntax: 
 
 `"$type": "YourNamespace.YourItemModuleName, YourAssemblyName"`
 

@@ -113,3 +113,8 @@ The `Creature Spawner` component allow you to spawn a creature with some paramet
 Attach this component to any audiosource to automatically link it to the game mixer in game (to make sound options working as well as slowing time effect).
 
 ![](https://i.imgur.com/iXUPfyD.png)
+
+# Zone
+Zone component are used to trigger specific actions when the player or an NPC enter it's attached collider.
+
+![](https://i.imgur.com/8GhDrfp.png)

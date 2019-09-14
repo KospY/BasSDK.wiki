@@ -1,0 +1,34 @@
+By default, when you create a JSON file used to override the default one, each array will be appended with the data from the custom JSON. 
+It's ok for some array, however it prevent overriding an existing array item as the JSON serializer will rather create another item instead, causing duplicates.
+
+To prevent this, an identifier field as been set in some arrays, and the serializer will instead update the corresponding array item if an item in the custom JSON have the same ID.
+
+Below you will find the list of the current arrays that can be updated relative to their identifier field.
+
+## Level JSON
+
+modes (ID field: name)
+modules (ID field: $type)
+
+## Text JSON
+pagegroups (ID field: id), 
+strings (ID field: id)
+
+## Ragdoll JSON
+parts (ID field: bone)
+
+## Item JSON
+displayNames (ID field: language)
+descriptions (ID field: language)
+modules (ID field: $type)
+damagers (ID field: transformName)
+interactables (ID field: transformName)
+whooshs (ID field: transformName)
+customSnaps (ID field: holderName)
+
+## Creature JSON
+spells (ID field: spellID)
+holders (ID field: name)
+
+Notes:
+* If you don't put the ID field in the JSON, an error will be thrown in the console and the JSON will be ignored.

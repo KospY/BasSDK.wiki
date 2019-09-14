@@ -29,7 +29,7 @@ Below you will find the list of the current arrays concerned with the name of th
 * spells (ID field: spellID)
 * holders (ID field: name)
 
-So, for example, if you want to add a tips in the house as well as changing the default help text in the book, you can do this:
+So, for example, if you want to add a tips in the house as well as changing the default help text in the book, you can do the following:
 
 ```
 {
@@ -55,3 +55,4 @@ So, for example, if you want to add a tips in the house as well as changing the 
 }
 ```
 
+Also please note that if you don't put the corresponding ID field in the custom JSON, an error will be thrown in the console and the JSON will be ignored.

@@ -1,4 +1,4 @@
-# Note: This documentation is not yet updated for U8!
+# Warning: This documentation is not yet updated for U8!
 
 ## Introduction
 

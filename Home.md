@@ -1,3 +1,5 @@
+# Note: This documentation is not yet updated for U8!
+
 ## Introduction
 
 With this SDK, you will find all the tools you need to create mods for the game Blade & Sorcery.

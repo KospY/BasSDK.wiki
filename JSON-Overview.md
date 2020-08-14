@@ -10,21 +10,22 @@ The default folder contains all the definitions of the current game and **should
 Currently, the game use 21 types of JSON:
 
 * **Brains** - AI parameters (aim precision, strafe distance, attack speed...)
-* **Collisions** - Collision effects (particles, sounds, decals...) relative to the type of surface hit
+* **ColliderGroups** - Parameters of a specific item part (Blade, Handle, Crystal...)
 * **Containers** - Equipment definition for NPC, and other containers (chests, inventories, merchants...)
 * **Creatures** - NPC and player parameters (health, mana, look...)
 * **CreatureTable** - Pick creature(s) given random distributions. This is used to randomly spawn enemies
 * **Damager** - Damage definition for an item (damage type, penetration force, impulse force needed...)
-* **Effects** - Effect to apply on a creature or object (electricity effect for example)
+* **Effects** - Definition of all Sounds, Particles, VFX graph, Decals, Painting, Shader and Mesh effects used
 * **Expressions** - Character face expression
-* **FXs** - Effects used for collisions, magic or other things (particles, sounds, decals...)
 * **HandPoses** - Array of positions and rotations to define a hand pose (grabbed, pointing, etc...)
 * **Interactables** - Parameters for interactable objects (handles, holsters, ropes...) 
 * **Items** - Parameters for all existing items (weapons, apparels, potions...)
 * **Levels** - Parameters for all existing levels (Arena, Ruins, etc...)
 * **LootTables** - Same as CreatureTable but for items. Used to randomly fill containers with equipment.
+* **MaterialDamages** - Damage parameters relative to materials
+* **MaterialEffects** - Effects parameters relative to materials
+* **Materials** - Physical surface parameters (toughness, velocity absorption...)
 * **Menus** - Book menu page parameters
-* **PhysicMaterials** - Physical surface parameters (toughness, velocity absorption...)
 * **Ragdolls** - Colliders, joints and rigid bodies parameters for creatures
 * **Spells** - Still WIP. Will contain all the parameters for spells
 * **Texts** - Still WIP. Will contain all the text translation for each language

@@ -111,6 +111,7 @@ The `Item Spawner` component allow you to spawn an item not available from the S
 
 Notes: 
 * If your mod contains some item prefabs, you can directly drop them in the scene.
+* If you place them in the scene, in the Item Definition "Spawn on Load" MUST be ticked. This must be the case for every Item Definition stored in the level.
 
 # Creature Spawner
 The `Creature Spawner` component allow you to spawn a creature with parameters that have content from JSON files you have created or that is already in the base game. Along with this, you can also set a delay for spawning.

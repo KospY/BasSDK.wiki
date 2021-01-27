@@ -26,15 +26,23 @@ Once this is completed, you should find a material and CubeMap file. If you clic
 ![](https://i.imgur.com/buwbPup.gif)
 
 # Wave selector
-UI Wave Selector is used to display the wave selector menu.
-The array `waveSelectors` in the wave JSON is used to reference the ID set on this component. 
+The wave selector lets the player spawn waves of enemies. This can be found in Assets/SDK/Prefabs/Maps
 
-![](https://i.imgur.com/b3s3r78.png)
+![](https://i.imgur.com/r4BXgtY.png)
 
-Spawn Location reference the spawn location component, used to reference the group of spawn points used.
+If you click the dropdown on the wave selector, you can see the component "WaveSelector". On this, you should be able to see the components needed to fill in. 
 
-![](https://i.imgur.com/eUg5heA.png)
+![](https://i.imgur.com/TuyNpmp.png)
 
+* The ID is the component stated in "Waves" json. It allows the game to see what waves are situated to what level, and allow the user to create custom waves for their maps
+* Menu Address should not be changed.
+* Spawn Location is another game component labelled below. 
+
+Spawn Location is another script that needs to be added to allow NPCs to spawn. 
+
+![](https://i.imgur.com/UAGhWhQ.png)
+
+You need to create a separate GameObject containing this script. Then, put other gameobjects as a child on to it. Move the GameObjects to locations where the NPC will spawn, similarly to the player spawn. Blue will always point forward, meaning that the NPCs will spawn facing the direction the blue arrow is pointing. Create multiple of these, then in the Spawn Location script, move the children to the List. 
 Notes: 
 * It's possible to create multiple wave selector with different spawn points and waves.
 * AltarSandBook or AltarGreyBook prefabs can be used to set a wave selector (include an altar and book mesh).
@@ -44,6 +52,8 @@ UI Item Selector is used to display the item selector menu.
 Spawn point is the reference of the transform used to spawn the item.
 
 ![](https://i.imgur.com/yIGbox2.png)
+
+
 
 Notes: 
 * Item will spawn relative to their holder point.

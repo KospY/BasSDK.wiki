@@ -1,4 +1,4 @@
-Since update 6.1, the game feature and in-game console can be activated by pressing `F8`.
+Blade and Sorcery has a console which can be used to debug mods, as well as allow custom commands and easy-access commands like loading levels and spawning items. This console can be viewed by pressing F8.
 
 ![](https://i.imgur.com/0QXvQ9h.png)
 

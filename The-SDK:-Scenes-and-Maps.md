@@ -1,3 +1,4 @@
+_This is a work in progress by Drags, so some content may be missing or out of date_
 # Scenes
 
 The SDK contains an example scene called "Protolevel". We will be using this as an example to show what you can do for levels.

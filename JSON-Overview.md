@@ -1,6 +1,6 @@
 ##  Introduction
 
-JSON files are the foundation for modding, these files are read by the game at runtime and act as definition files for game parameters. It can also reference asset bundles (meshes, textures, audio, etc...) and custom class type (plugins, custom code).
+JSON files are the foundation for modding, these configuration files are read by the game at runtime and act as definition files for game parameters. It can also reference asset bundles (meshes, textures, audio, etc...) and custom class type (plugins, custom code).
 
 JSON files are located in the game directory folder: ``[Blade & Sorcery folder]\BladeAndSorcery_Data\StreamingAssets``.
 By default this folder should only contain a folder called "Default". 

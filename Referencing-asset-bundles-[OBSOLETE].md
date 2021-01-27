@@ -1,3 +1,5 @@
+# In terms of 8.4, do not follow this guide. Asset Bundles are now obsolete, and this page will be deleted when 8.4 is officially released. If you want to make a mod for versions before 8.4, then you can still use this page
+
 Once the asset bundle is created and moved to the mod folder (StreamingAssets), we need to reference it in the corresponding JSON.
 
 We will take the example of the WitchBroom, included in the SDK.

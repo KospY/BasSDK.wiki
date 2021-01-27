@@ -1,15 +1,16 @@
-# Scene example
+# Scenes
 
-The SDK include an example of a scene ready to be exported to asset bundle (ProtoLevel). It's recommended to take a look at this scene before going next.
+The SDK contains an example scene called "Protolevel". We will be using this as an example to show what you can do for levels.
 
-![](https://i.imgur.com/FXnnVW9.png)
+![](https://i.imgur.com/E9J0Xwf.png)
 
-You will find below the level components that can be used by the game:
+Below, you will see all available tools that allow you to create your level!
 
 # Level Definition
 Level definition is the only mandatory component in the scene. It define the starting position of the player, if the player body must be spawned and allow referencing some transforms that can be used later from level modules.
 
-![](https://i.imgur.com/oAKIZcp.png)
+![](https://i.imgur.com/8xkMvia.png)
+The "Player Start" part of this component is neccessary. To do this, create a GameObject. Name it "PlayerStart" (Optional) and then drag it on to the Player Start area. Now, move that PlayerStart gameobject to the bottom of where the your scene is, as it will be the location the player will spawn when you load the map. Remember, the Blue Arrow ALWAYS points forward. If the blue arrow always points to the same location, look at the bar, and you should see "Global". Change that to "Local" and it should work correctly.
 
 # Render cube map
 This component allow the creation of the preview orb on the world map.
@@ -18,12 +19,10 @@ This component allow the creation of the preview orb on the world map.
 
 To use it you need to place it in the desired position and press "Create level preview"
 
-![](https://i.imgur.com/3bj57kM.png)
+![](https://i.imgur.com/mJPoQsP.png)
+Once this is completed, you should find a material and CubeMap file. If you click on the .cubemap file, you will be able to see its components. If you got to the bottom right you should see the example of what you will be able to see on the map. To change the rotation of this cubemap, you can drag it to alter its rotation.
 
-A material and cubemap will be created near the scene and the files will be set with an asset bundle label.
-This label can be merged later if your mod also use an asset bundle for other items (Unity don't allow scenes and assets to be merged in the same asset bundle).
-
-![](https://i.imgur.com/81R2y9q.png)
+![](https://i.imgur.com/buwbPup.gif)
 
 # Wave selector
 UI Wave Selector is used to display the wave selector menu.

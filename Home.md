@@ -11,7 +11,7 @@ This repository contains 3 folders:
 * **Plugins** - A visual studio project example of a plugin (generate a custom dll)
 * **ModFolderExample** - An example of finished mod.
 
-This repository also hosts a template file [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) to be used as a template for mod creation. A manifest.json file is required for Blade and Sorcery to detect the mod you have created, otherwise the folder/mod will simply be ignored. In this file, you must edit the name of the mod, the mod version, the description and the author. As the game updates, the GameVersion should also be changed if the mod is created for it. For example, the GameVersion must be "8.3" if the mod is updated for 8.3, as mod loader programs like Vortex use this information to tell the users if the mod if out of date.
+This repository also hosts a template file [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) to be used as a template for mod creation. A manifest.json file is required for Blade and Sorcery to detect the mod you have created, otherwise the folder/mod will simply be ignored. In this file, you must edit the name of the mod, the mod version, the description and the author. As the game updates, the GameVersion should also be changed if the mod is created for it. For example, the GameVersion must be "8.3" if the mod is updated for 8.3, as mod loader programs like Vortex use this information to tell the users if the mod if out of date. You can also copy the manifest.json from other mods, just make sure that you edit the contents inside.
 
 ## Documentation summary
 

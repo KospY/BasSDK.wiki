@@ -11,7 +11,8 @@ Below, you will see all available tools that allow you to create your level!
 Level definition is the only mandatory component in the scene. It define the starting position of the player, if the player body must be spawned and allow referencing some transforms that can be used later from level modules.
 
 ![](https://i.imgur.com/8xkMvia.png)
-The "Player Start" part of this component is neccessary. To do this, create a GameObject. Name it "PlayerStart" (Optional) and then drag it on to the Player Start area. Now, move that PlayerStart gameobject to the bottom of where the your scene is, as it will be the location the player will spawn when you load the map. Remember, the Blue Arrow ALWAYS points forward. If the blue arrow always points to the same location, look at the bar, and you should see "Global". Change that to "Local" and it should work correctly.
+
+The "Player Start" part of this component is necessary. To do this, create a GameObject. Name it "PlayerStart" (Optional) and then drag it on to the Player Start area. Now, move that PlayerStart gameobject to the bottom of where the your scene is, as it will be the location the player will spawn when you load the map. Remember, the Blue Arrow ALWAYS points forward. If the blue arrow always points to the same location, look at the bar, and you should see "Global". Change that to "Local" and it should work correctly.
 
 # Render cube map
 This component allow the creation of the preview orb on the world map.
@@ -21,6 +22,7 @@ This component allow the creation of the preview orb on the world map.
 To use it you need to place it in the desired position and press "Create level preview"
 
 ![](https://i.imgur.com/mJPoQsP.png)
+
 Once this is completed, you should find a material and CubeMap file. If you click on the .cubemap file, you will be able to see its components. If you got to the bottom right you should see the example of what you will be able to see on the map. To change the rotation of this cubemap, you can drag it to alter its rotation.
 
 ![](https://i.imgur.com/buwbPup.gif)

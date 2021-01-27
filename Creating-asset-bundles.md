@@ -1,3 +1,5 @@
+# AFTER 8.4, THIS DOCUMENT WILL BE OBSOLETE. A NEW DOCUMENT CONTAINING INFORMATION ON "Addressables" WILL BE CREATED IN DUE COURSE
+
 ## Introduction
 
 An asset bundle is an Unity package file containing assets. These files can be loaded by the game and allow importing Unity objects like prefabs, meshes, textures, materials, particles, etc...

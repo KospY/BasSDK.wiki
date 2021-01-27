@@ -1,8 +1,8 @@
-# Warning: This documentation is not yet updated for U8!
+# Warning: This documentation is not yet updated for U8! This document is currently a work in progress by Drags, and will be updated frequently if any new changes come in to place.
 
 ## Introduction
 
-With this SDK, you will find all the tools you need to create mods for the game Blade & Sorcery.
+With this SDK, you will find all the tools you need to create mods for the game Blade & Sorcery. This SDK will allow the user to create Weapon/Item Mods, Levels/Maps and effects and be able to implement them in to the game. 
 
 This repository contains 3 folders:
 

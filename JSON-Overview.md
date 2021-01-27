@@ -7,7 +7,7 @@ These JSON files are stored in the Default folder, found in ``B:\Steam Games\ste
 To edit contents inside the vanilla game JSONs, you can copy the file to a separate folder inside the "Mods" folder in StreamingAssets. Once done, you put a [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) inside that folder, then you can edit the contents of the JSON without overwriting the Default folder files. The folder you created in mods will be read first, so this means that the files you edit that overwrite the Default JSON files will load instead of the JSON files stored in Default
 ##  JSON types
 Currently, the game use 21 types of JSON:
-* **BehaviorTrees - 
+* **BehaviorTrees** - [?]
 * **Brains** - AI parameters (aim precision, strafe distance, attack speed...)
 * **ColliderGroups** - Parameters of a specific item part (Blade, Handle, Crystal...)
 * **Containers** - Equipment definition for NPC, and other containers (chests, inventories, merchants...)

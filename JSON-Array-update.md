@@ -13,9 +13,6 @@ Below you will find the list of the current arrays concerned with the name of th
 * pagegroups (ID field: id), 
 * strings (ID field: id)
 
-## Ragdoll JSON
-* parts (ID field: bone)
-
 ## Item JSON
 * displayNames (ID field: language)
 * descriptions (ID field: language)

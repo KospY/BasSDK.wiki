@@ -74,10 +74,9 @@ Notes:
 * Home map can be changed in Game.json (`levelHome` parameter)
 
 # Mirror
-The Mirror component and prefab is used to display a mirror on the referenced mesh.
-Parameters should be self explanatory.
+The Mirror component and prefab is used to display a mirror. The "Zone" box collider which you can edit defines the area where the mirror will work. If the player is outside that zone, the mirror will deactivate.
 
-![](https://i.imgur.com/SIF7xJO.png)
+![](https://i.imgur.com/yL054Ef.png)
 
 # Pages viewer
 The `PageViewer` prefab show text and image of the page group ID provided.
@@ -92,9 +91,9 @@ Checking 'Player Rack' will spawn the saved player weapons on it.
 ![](https://i.imgur.com/PzaY4UF.png)
 
 # Ropes
-Rope Definition component are used to create ropes. It derive from Handle Definition and automatically generate a rope in game from the start and end position provided. Parameters should be self explanatory.
+Rope Definition component are used to create ropes. It derive from Handle Definition and automatically generate a rope in game from the start and end position provided. Parameters should be self explanatory, and you are able to move the end to allow you to change the rotation and length of the rope itself.
 
-![](https://i.imgur.com/fHKdGcB.png)
+![](https://i.imgur.com/bOifJoG.png)
 
 Notes: 
 * The prefabs `RopeHorizontal` and `RopeVertical` can be used to create rope quicker.
@@ -114,17 +113,24 @@ Notes:
 * If your mod contains some item prefabs, you can directly drop them in the scene.
 
 # Creature Spawner
-The `Creature Spawner` component allow you to spawn a creature with some parameters.
+The `Creature Spawner` component allow you to spawn a creature with parameters that have content from JSON files you have created or that is already in the base game. Along with this, you can also set a delay for spawning.
 
 ![](https://i.imgur.com/zOuMCeD.png)
 
-# Audio linker
+# Audio Mixer linker
 
-Attach this component to any audiosource to automatically link it to the game mixer in game (to make sound options working as well as slowing time effect).
+Attach this component to any audiosource to automatically link it to the game mixer in game (to make sound options working as well as slowing time effect). Put this on an Audio Source to allow the players to adjust the sound volume in game via sound settings.
 
 ![](https://i.imgur.com/iXUPfyD.png)
 
 # Zone
-Zone component are used to trigger specific actions when the player or an NPC enter it's attached collider.
+Zone component are used to trigger specific actions when the player or an NPC enter it's attached collider. The collider must be set to "Trigger" also, to make sure that the zone works correctly.
+The zone can teleport the player, delete items, kill NPCs and the player, spawn effects, as well as have Events occur via scripts or adjust game values. 
 
-![](https://i.imgur.com/8GhDrfp.png)
+![](https://i.imgur.com/NOLOlBg.png)
+
+The enter event is when the player enters the zone, and the exit event is when the player exits the zone. It allows you to adjust many components. For example, enable or disable a gameobject
+
+![](https://i.imgur.com/JtBZikh.png)
+
+This would mean that when the player enters the zone, the GameObject will disappear/disable, and will reappear/enable when the player enters the zone again. 

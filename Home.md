@@ -23,11 +23,6 @@ This repository also hosts a template file [manifest.json](https://github.com/Ko
 * [Items and Weapons](https://github.com/KospY/BasSDK/wiki/The-SDK:-Items-and-Weapons)
 * [Scenes and Maps](https://github.com/KospY/BasSDK/wiki/The-SDK:-Scenes-and-Maps)
 
-### Custom assets
-* [Creating asset bundles](https://github.com/KospY/BasSDK/wiki/Creating-asset-bundles)
-* [Referencing asset bundles](https://github.com/KospY/BasSDK/wiki/Referencing-asset-bundles)
-* [Scene components](https://github.com/KospY/BasSDK/wiki/Scene-components)
-
 ### Plugins
 * [Configuring Visual Studio](https://github.com/KospY/BasSDK/wiki/Configuring-Visual-Studio)
 * [Item Modules](https://github.com/KospY/BasSDK/wiki/Item-modules)

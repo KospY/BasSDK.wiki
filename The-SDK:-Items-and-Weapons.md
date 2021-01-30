@@ -90,7 +90,7 @@ Axe Slash
 
 ![](https://i.imgur.com/OtTfwK9.png)
 
-##Handle
+## Handle
 
 Handles are how the player hold the weapon. The handle size must be set via the "Axis Length"
 

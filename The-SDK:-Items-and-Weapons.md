@@ -1,4 +1,3 @@
-_This document is a work in progress by Drags, and is not yet completed._
 
 ## Introduction
 

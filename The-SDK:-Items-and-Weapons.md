@@ -116,3 +116,5 @@ The Parry Definition lets the NPC know the size of the weapon, and the overall a
 ## Whoosh
 
 The whoosh is a script which displays where the "whooshing" sound plays when you swing the weapon.
+
+![](https://i.imgur.com/APx54Gq.png)

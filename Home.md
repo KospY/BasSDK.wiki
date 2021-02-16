@@ -20,6 +20,7 @@ This repository also hosts a template file [manifest.json](https://github.com/Ko
 * [Array update](https://github.com/KospY/BasSDK/wiki/JSON-Array-update)
 
 ### The SDK
+* [Addressables](https://github.com/KospY/BasSDK/wiki/The-SDK:-Addressables)
 * [Items and Weapons](https://github.com/KospY/BasSDK/wiki/The-SDK:-Items-and-Weapons)
 * [Scenes and Maps](https://github.com/KospY/BasSDK/wiki/The-SDK:-Scenes-and-Maps)
 

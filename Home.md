@@ -14,7 +14,7 @@ This repository also hosts a template file [manifest.json](https://github.com/Ko
 ## Documentation summary
 
 ### JSON
-* [Overview](https://github.com/KospY/BasSDK/wiki/JSON-Overview)
+* [Overview](https://github.com/KospY/BasSDK/wiki/JSONs:-An-Overview)
 * [Modding and Overwriting](https://github.com/KospY/BasSDK/wiki/JSONs:-Modding-and-Overwriting)
 * [Items and Weapons Configuration](https://github.com/KospY/BasSDK/wiki/JSONs:-Item-and-Weapon-Configuration)
 * [Array update](https://github.com/KospY/BasSDK/wiki/JSON-Array-update)

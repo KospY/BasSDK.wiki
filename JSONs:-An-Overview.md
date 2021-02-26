@@ -28,7 +28,7 @@ Currently, the game use 21 types of JSON:
 * **Ragdolls** - Colliders, joints and rigid bodies parameters for creatures
 * **Spells** - Contains parameters for all existing spells. (Fire, Gravity, Lightning... etc)
 * **Texts** - Work in Progress! This is used to define text used in game to assist in different languages
-* **UMAPresets** - Human look parameters (hair color, size, beard....) [REMOVE WHEN 8.4 IS RELEASED, AS THIS FOLDER IS REMOVED]
+* **Liquids** - Defines the JSON for potions! Allows custom edits of potion parameters, and allows the use for modders to make their own.
 * **Waves** - Wave definition (creature spawned, order, min/max count...) 
 * **Game.json** - Game parameters
 

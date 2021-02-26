@@ -10,7 +10,6 @@ The Item Definition is the core component of items. It is necessary for items an
 ![](https://i.imgur.com/XCchfj6.png)
 
 * The Item ID will have to match the Item JSON ID for the item to work.
-* LoadOnStart is only to be ticked if the item is spawned inside a map. If you plan to just use this as a weapon that spawns from a book, keep this unticked.
 * HolderPoint is a component that is automatically added when the Item Definition is added. The HolderPoint is the point of the rotation the weapon will be on the hip/back of the player and the way it is held on the item rack. The Blue Arrow of the HolderPoint points DOWN, meaning if the blue arrow points towards the tip of the blade, it means that the weapon will be held pointing the tip of the blade to the floor. The position of this defines where the center snap is. The Red arrow points sideways of the center of the blade.
 
 ![](https://i.imgur.com/RWUqJI9.png)

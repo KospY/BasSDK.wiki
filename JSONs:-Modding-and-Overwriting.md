@@ -1,7 +1,7 @@
 To create a mod, you must first create a folder inside the "Mods" folder stored in StreamingAssets (steamapps\common\Blade & Sorcery\BladeAndSorcery_Data\StreamingAssets\Mods). Name this mod something unique, then obtain a [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) from either this hyperlink or from another mod.
 A manifest.json file is required for Blade and Sorcery to detect the mod you have created, otherwise the folder/mod will simply be ignored. In this file, you must edit the name of the mod, the mod version, the description and the author. 
 
-As the game updates, the GameVersion should also be changed if the mod is created for it. For example, the GameVersion must be "8.4" if the mod is updated for 8.4, as mod loader programs like Vortex use this information to tell the users if the mod if out of date. You can also copy the manifest.json from other mods, just make sure that you edit the contents inside.
+As the game updates, the GameVersion should also be changed if the mod is created for it. For example, the GameVersion must be "9.0" if the mod is updated for Update 9.0, as mod loader programs like Vortex use this information to tell the users if the mod if out of date. You can also copy the manifest.json from other mods, just make sure that you edit the contents inside.
 
 The game will only read folders containing a manifest.json, and the Nexus Vortex mod manager will also use this manifest to correctly detect your mod, including reading the name and version, as well as detecting if the mod is updated for the correct version.
 

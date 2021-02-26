@@ -7,7 +7,7 @@ The SDK contains tools to allow users to create props and weapons to be able to 
 
 The Item Definition is the core component of items. It is necessary for items and weapons to be able to spawn and use and defines all components necessary for the item to work. Inserting an Item definition will automatically add a rigidbody component, and the script is called "Item".
 
-![](https://i.imgur.com/3zZMGPj.png)
+![](https://i.imgur.com/XCchfj6.png)
 
 * The Item ID will have to match the Item JSON ID for the item to work.
 * LoadOnStart is only to be ticked if the item is spawned inside a map. If you plan to just use this as a weapon that spawns from a book, keep this unticked.

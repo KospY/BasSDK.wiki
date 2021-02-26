@@ -22,7 +22,7 @@ _Note: The JSON used for this is the SwordShortCommon_
 
 **"version"** : This must match the in-game JSON version for the Item Definition. At the current moment (Update 9) this should remain at "**4**". Do not change this.
 
-**"localizationId"** : This is to reference another ID, and is recommended to change to a Unique Identifier. Perhaps you can use a dupelicate ID to the "ID" of this JSON.
+**"localizationId"** : This is to reference another ID, and is recommended to change to a Unique Identifier. Perhaps you can use a duplicate ID to the "ID" of this JSON.
 
 **"displayName"** : This is how the item name is displayed inside the book, as well as what text displays when you hover your hand over the item.
 

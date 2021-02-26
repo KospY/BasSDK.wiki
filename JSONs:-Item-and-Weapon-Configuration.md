@@ -20,7 +20,7 @@ _Note: The JSON used for this is the SwordShortCommon_
 
 **"saveFolder"** : This is for internal use, and does not need to be changed. This can be left to **Bas**
 
-**"version"** : This must match the in-game JSON version for the Item Definition. At the current moment (Update 8.4) this should remain at "**4**". Do not change this.
+**"version"** : This must match the in-game JSON version for the Item Definition. At the current moment (Update 9) this should remain at "**4**". Do not change this.
 
 **"localizationId"** : This is to reference another ID, and is recommended to change to a Unique Identifier. Perhaps you can use a dupelicate ID to the "ID" of this JSON.
 

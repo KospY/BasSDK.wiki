@@ -1,5 +1,4 @@
-# Warning: This documentation is not yet updated for U8!
- This document is currently a work in progress by Drags, and will be updated frequently if any new changes come in to place.
+This document is currently a work in progress by Drags, and will be updated frequently if any new changes come in to place.
 
 ## Introduction
 
@@ -16,7 +15,8 @@ This repository also hosts a template file [manifest.json](https://github.com/Ko
 
 ### JSON
 * [Overview](https://github.com/KospY/BasSDK/wiki/JSON-Overview)
-* [Modding](https://github.com/KospY/BasSDK/wiki/JSON-Modding)
+* [Modding and Overwriting](https://github.com/KospY/BasSDK/wiki/JSONs:-Modding-and-Overwriting)
+* [Items and Weapons Configuration](https://github.com/KospY/BasSDK/wiki/JSONs:-Item-and-Weapon-Configuration)
 * [Array update](https://github.com/KospY/BasSDK/wiki/JSON-Array-update)
 
 ### The SDK

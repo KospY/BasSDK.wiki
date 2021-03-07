@@ -27,19 +27,19 @@ When I defined making it so Unity components will not be mentioned, this is an e
 ### Paintable - After Update 9.1, this script should be removed and replaced with Reveal (info below). After Update 10, this script will be removed.
 The Paintable script let's blood and decals be added to the weapon mesh. 
 
+![](https://i.imgur.com/LLWieQy.png)
+
 ![](https://i.imgur.com/sZ2MvzP.png)
 
 This script does not need configuring, just put it on the mesh at hand. However, if you use a shader like Audodesk Interactive, you will need to add to material properties and replace _BaseMap with _MainTex
 
-## Reveal Decal
+### Reveal Decal
 
 ![](https://i.imgur.com/K7JgmQW.png)
 
 Reveal is the replacement to Paintable for weapons. It is more performant than Paint, and can create a better looking blood effect. 
 
 INFO: Reveal WILL ONLY WORK for the new ThunderRoad/Lit Shader (which uses Basemap, Normal Map and MSAOE Map) and URP/Lit. Make sure that these shaders are assigned before adding Reveal Decal. Do not change the material that the Reveal Decal generates, as this will change the looks of your weapon when it hits an enemy.
-
-![](https://i.imgur.com/LLWieQy.png)
 
 ### Emission/Imbue
 For imbue, things have to be a little different. The ImbueMap must be created for the mesh (or you can use another texture, like the weapon's metallic map) and put it in the "Emission" part of the material. For the emission colour, it MUST be set to 1,1,1 otherwise the imbue will not work.

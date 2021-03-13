@@ -32,19 +32,19 @@ _Note: The JSON used for this is the Gladiator1_
 
 "**waveSelectors**" : Displays what maps these waves are available for. By default, this is set to:
 
-_"waveSelectors": [_
+"waveSelectors": [
 
-    _"Arena",_
+    "Arena",
 
-    _"Ruins",_
+    "Ruins",
 
-    _"Market",_
+    "Market",
 
-    _"Canyon",_
+    "Canyon",
 
-    _"Citadel"_
+    "Citadel"
 
-  _],_
+  ],
 
 To add more to this list, add a comma after "Citadel" then underneath add your map ID, surrounded by quotation marks.
 

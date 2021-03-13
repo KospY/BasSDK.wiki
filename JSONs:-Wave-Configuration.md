@@ -64,9 +64,9 @@ Groups are the enemy information. The more there are, the longer the wave lasts.
 
 "**factionID**" : This is the ID of the faction used. This is in a numberacle form;
 
-* **-1** : Passive (does not attack anyone)
+* **-1** : Passive (does not attack anyone, will be attacked by other factions)
 * **0** : None (will attack player and other factions)
-* **1** : Ignore (<?>)
+* **1** : Ignore (Passive, not attacked by other factions)
 * **2** : Player (will attack all other factions except for the player, also known as "friendly")
 * **3** : Bandits (will attack all other factions except its own)
 * **4** : Cult (will attack all other factions except its own)
@@ -82,8 +82,8 @@ Groups are the enemy information. The more there are, the longer the wave lasts.
 
 "**overrideMaxMelee**2 : When set to true, it limits the amount of enemies that can attack you at a time. This limit is set by "overrideMaxMeleeCount" and "minMaxCount"
 
-"**spawnPointIndex**" : <?>
+"**spawnPointIndex**" : The spawn point they spawn at (Like at arena there is 4, -1 sets them to all)
 
-"**conditionStepIndex**" : <?>
+"**conditionStepIndex**" : Index of the spawn group to use as a condition for the group
 
-"**conditionThreshold**" : <?>
+"**conditionThreshold**" : How few must be left in order for the condition to be met

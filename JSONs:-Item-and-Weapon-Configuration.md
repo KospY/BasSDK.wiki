@@ -60,6 +60,7 @@ _Note: The JSON used for this is the SwordShortCommon_
 * Misc
 * Traps
 * Funny
+Custom categories can be added by mods as well.
 
 **"iconEffectId"** : This is used for spells on the spell wheel.
 
@@ -67,7 +68,7 @@ _Note: The JSON used for this is the SwordShortCommon_
 
 **"prefabAddress"** : This is to reference the Item in Unity using addressables. To find out how to reference Addressables, check [here.](https://github.com/KospY/BasSDK/wiki/The-SDK:-Addressables) The Item MUST be the same reference used in the addressables group.
 
-**"pooledCount"** : <?>
+**"pooledCount"** : This is the maximum count for item pooling. Item pooling is a system in which items are "stored" behind the scenes when despawning instead of being removed. This helps with performance for things that get spawned often, like for example arrows.
 
 **"type"** : This is to reference what type of item is used. For example, "Weapon" and "Prop".
 
@@ -80,10 +81,12 @@ _Note: The JSON used for this is the SwordShortCommon_
 * Shield: Used for NPCs to equip weapons.
 * Arrow: Used to allow to be inserted in base-game quiver
 * Bolt: Used for future usage if Crossbows are added to the base game
-* Cork: Used for tops of potions
+* Cork: Used for corks of potions
 * Torch: Used for the "Torch" slot on Citadel
+Custom slots can be added by mods as well.
 
-**"snapAudioContainerAddress"** : Audio used for the sound of taking the weapon from the slots. 
+**"snapAudioContainerAddress"** : Audio used for the sound of putting the weapon into a slot and taking it out.
+The audio group used for this **must** contain 2 sounds. The first one will be used for placing the item, the second one for removing it.
 
 **"mass", "drag" and "angularDrag** : This is used for handling of the weapon. To learn about mass and drag, check out [Mass](https://docs.unity3d.com/ScriptReference/Rigidbody-mass.html) and [Drag](https://docs.unity3d.com/ScriptReference/Rigidbody-drag.html)
 
@@ -113,7 +116,7 @@ _Note: The JSON used for this is the SwordShortCommon_
 
 **"telekinesisThrowRatio"** : <?>
 
-**"grippable"** : If the item can be gripped (does not mean grabbing by handle definition)
+**"grippable"** : If the item can be gripped on any spot (different from grabbing by handle definition)
 
 **"modules"** : Used for referencing script (this document will not contain information about the ItemModuleAI, as this does not need changing if you copy the correct base default weapon).
 

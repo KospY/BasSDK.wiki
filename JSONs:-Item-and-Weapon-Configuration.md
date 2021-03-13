@@ -89,6 +89,7 @@ Custom slots can be added by mods as well.
 The audio group used for this **must** contain 2 sounds. The first one will be used for placing the item, the second one for removing it.
 
 **"mass", "drag" and "angularDrag** : This is used for handling of the weapon. To learn about mass and drag, check out [Mass](https://docs.unity3d.com/ScriptReference/Rigidbody-mass.html) and [Drag](https://docs.unity3d.com/ScriptReference/Rigidbody-drag.html)
+NOTE: These values overwrite Unity's Rigidbody component values.
 
 **"manaRegenMultiplier"** : This is used for mana regeneration on Spells Only!
 
@@ -125,6 +126,6 @@ The audio group used for this **must** contain 2 sounds. The first one will be u
 
 **"damagers"** : This is to allow weapons to deal damage. The "transformName" references the name of the damager, and "damagerID" references the damager JSON. Damagers will be defined differently to the type of damage. 
 
-**"Interactables"** : This is to define handles. "InteractableId" references the Interactable JSONs, and the HandPose definition in this references the Handpose JSON.
+**"Interactables"** : This is to define handles. "InteractableId" references the Interactable JSONs, and the HandPose definition in this references the Handpose JSON. Note: This also applies to quivers, and will need to be made for custom quivers or holders.
 
-**whooshs"** : This is to define the sounds made when the item is swung. "transformName" references the name of the GameObject, as well as the "effectId" references the Effect JSON, which parameters define the sounds made.
+**whooshs"** : This is to define the sounds made when the item is swung. "transformName" references the name of the GameObject, as well as the "effectId" references the Effect JSON, which parameters define the sounds made. A Whoosh component will have to be made on the weapon for this to take effect, along with the "Whoosh" script added to it.

@@ -38,7 +38,7 @@ _Note: The JSON used for this is the SwordShortCommon_
 
 **"levelRequired"** : This is for future use. It is best to keep this at 0 for the time being.
 
-**"isStackable"** : _This is currently unknown to the author, and will be stated in the future_
+**"isStackable"** : <?>
 
 **"categoryPaths** This is to define where to find the items in the book. The categories are:
 * Unknown
@@ -118,7 +118,8 @@ The audio group used for this **must** contain 2 sounds. The first one will be u
 
 **"grippable"** : If the item can be gripped on any spot (different from grabbing by handle definition)
 
-**"modules"** : Used for referencing script (this document will not contain information about the ItemModuleAI, as this does not need changing if you copy the correct base default weapon).
+**"modules"** : Used for referencing scripts. For more information on modules and how to implement them click [here](https://github.com/KospY/BasSDK/wiki/Item-modules)
+(ItemModuleAI does not need changing if you copy the correct base default weapon).
 
 **"colliderGroups"** : This is to define imbuement. The "transformName" must be the colliderGroup name used in the prefab. The colliderGroup ID references the colliderGroup JSON, and will reference colliderGroups which are indifferent to types of weapon.
 

@@ -44,5 +44,4 @@ This repository also hosts a template file [manifest.json](https://github.com/Ko
 
 ## Tutorial videos
 * [Baron's guide on how to install mods post U6](https://www.youtube.com/watch?v=2JtNUPs0bqs&feature=youtu.be)
-* [Drag's guide on how to make modded weapons with the new SDK](https://www.youtube.com/watch?v=vaY6FMR2i_0&feature=youtu.be) [This is for Version 8.3, and will be updated once 8.4 is released and the video is ready]
-* [Drag's guide on implementing custom weapons in to your own waves](https://www.youtube.com/watch?v=DIaitCYlk0o&feature=youtu.be)
+* [Drags' guide on how to make modded weapons with the new SDK](https://www.youtube.com/watch?v=o2YRahXB9ag)

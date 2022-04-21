@@ -1,3 +1,5 @@
+# JSONs: Array Updating
+
 By default, when you create a JSON file used to override the default one, each array will be appended with the data from the custom JSON. 
 It's ok for simple arrays, however for some of them it prevent overriding an existing item as the JSON serializer will rather create another item instead, causing duplicates.
 

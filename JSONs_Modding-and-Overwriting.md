@@ -1,3 +1,5 @@
+# JSONs: Modding and Overwriting
+
 To create a mod, you must first create a folder inside the "Mods" folder stored in StreamingAssets (steamapps\common\Blade & Sorcery\BladeAndSorcery_Data\StreamingAssets\Mods). Name this mod something unique, then obtain a [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) from either this hyperlink or from another mod.
 A manifest.json file is required for Blade and Sorcery to detect the mod you have created, otherwise the folder/mod will simply be ignored. In this file, you must edit the name of the mod, the mod version, the description and the author. 
 

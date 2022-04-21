@@ -1,3 +1,6 @@
+---
+title: "JSONs: Item and Weapon Configuration"
+---
 # JSONs: Item and Weapon Configuration
 
 _For the SDK item/prop making, please visit this [page.](https://github.com/KospY/BasSDK/wiki/The-SDK:-Items-and-Weapons)_

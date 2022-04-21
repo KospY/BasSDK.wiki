@@ -1,3 +1,6 @@
+---
+title: "JSONs: Array Updating"
+---
 # JSONs: Array Updating
 
 By default, when you create a JSON file used to override the default one, each array will be appended with the data from the custom JSON. 

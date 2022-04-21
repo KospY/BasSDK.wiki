@@ -1,3 +1,6 @@
+---
+title: "The SDK: Addressables"
+---
 # The SDK: Addressables
 
 ## Introduction

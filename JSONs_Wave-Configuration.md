@@ -1,3 +1,6 @@
+---
+title: "JSONs: Wave Configuration"
+---
 # JSONs: Wave Configuration
 
 _This page will be updated if there are any changes to the JSON. However, this will not be instant, and may take some time to update._

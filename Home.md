@@ -1,14 +1,18 @@
-This document is currently a work in progress by Drags, and will be updated frequently if any new changes come in to place.
+This WIKI is currently in progress by Wully and Drags for Update 11. Information currently held on this WIKI may not be updated to the recent update.
 
 ## Introduction
 
-With this SDK, you will find all the tools you need to create mods for the game Blade & Sorcery. This SDK will allow the user to create Weapon/Item Mods, Levels/Maps and effects and be able to implement them in to the game. 
- 
-This repository contains 3 folders:
+_[Updated for Update 11]_
 
-* **BasAssetsCreator** - A Unity project used to create assets bundles (compressed archive containing textures, meshes, sounds, etc...).
-* **Plugins** - A visual studio project example of a plugin (generate a custom dll)
-* **ModFolderExample** - An example of finished mod.
+With this SDK, you will find all the tools you need to create mods for the game Blade & Sorcery. This SDK will allow the user to create all different sorts of modifications for the game, including adding items, weapons, maps and creatures (not armor).  
+ 
+This repository contains 4 folders:
+
+_BAS SDK Folder_
+* **Assets** - Contains core SDK files, examples and scripts.
+* **BuildStaging** - Contains all game JSONs, as well as handposes that can be used for the handpose script.
+* **Packages** - Contains information about the plugin versions needed for the SDK to function.
+* **ProjectSettings** - Contains the settings for the project.
 
 This repository also hosts a template file [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) to be used as a template for mod creation. 
 ## Documentation summary

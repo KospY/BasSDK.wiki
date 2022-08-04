@@ -14,7 +14,6 @@ _BAS SDK Folder_
 * **Packages** - Contains information about the plugin versions needed for the SDK to function.
 * **ProjectSettings** - Contains the settings for the project.
 
-This repository also hosts a template file [manifest.json](https://github.com/KospY/BasSDK/blob/master/_ModsExamples/ModFolder/WitchBroom/manifest.json) to be used as a template for mod creation. 
 ## Documentation summary
 
 ### JSON

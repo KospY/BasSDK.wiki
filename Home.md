@@ -14,6 +14,13 @@ _BAS SDK Folder_
 * **Packages** - Contains information about the plugin versions needed for the SDK to function.
 * **ProjectSettings** - Contains the settings for the project.
 
+_Assets Folder_
+The assets folder contains all scripts and examples. 
+* **AddressableAssetsData** - Contains addressables settings for the project.
+* **AssetDependencies** - This folder contains dependencies for the ProtoLevel. This is safe to delete if you do not want to utilise the ProtoLevel
+* **SDK** - Contains all scripts, shaders, examples and all other components needed to make Mods.
+* **XR** - Contains information on XR Loaders and SDKs.
+
 ## Documentation summary
 
 ### JSON

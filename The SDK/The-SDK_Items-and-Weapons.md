@@ -1,6 +1,4 @@
 ---
-title: "The SDK: Items and Weapons"
----
 # The SDK: Items and Weapons
 
 ## Introduction

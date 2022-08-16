@@ -1,1 +1,1 @@
-[The new wiki](https://kospy.github.io/BasSDK/)
+# [The new wiki](https://kospy.github.io/BasSDK/)

@@ -1,1 +1,1 @@
-The contents of this page will be updated when new updates for Blade and Sorcery are released. This won't be done straight away, but it will occur in due course. If any mistakes were made on any page, please let Drags know on the Discord.
+ 
